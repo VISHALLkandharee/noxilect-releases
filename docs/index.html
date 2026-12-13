@@ -3,121 +3,229 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Noxilect: screen to clean, private PDF</title>
-  <meta name="description" content="Noxilect turns any part of your screen into a searchable PDF, reads the text on your PC and helps you black out private details for good. For Windows.">
-  <meta property="og:title" content="Noxilect: screen to clean, private PDF">
-  <meta property="og:description" content="Capture part of your screen, black out private details, save a clean, searchable PDF. The work happens on your PC.">
-  <meta property="og:image" content="https://noxilect.com/icon.png">
+  <title>Noxilect: screen captures as clean PDFs, private details blacked out</title>
+  <meta name="description" content="Capture part of your screen, black out email addresses, phone numbers, card numbers and other private details for good, and save a clean, searchable PDF. It all happens on your Windows PC.">
+  <meta name="theme-color" content="#0b3b5c">
+  <link rel="canonical" href="https://noxilect.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://noxilect.com/">
+  <meta property="og:title" content="Noxilect: your screen, as a clean PDF, with private details blacked out for good">
+  <meta property="og:description" content="Turn part of your screen into a clean, searchable PDF with private details blacked out for good. It all happens on your PC.">
+  <meta property="og:image" content="https://noxilect.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/icon.svg" type="image/svg+xml">
   <link rel="icon" href="/icon.png" type="image/png">
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+
   <header class="top">
-    <div class="wrap">
-      <a class="brand" href="/"><img src="/icon.svg" alt="" width="32" height="32">Noxilect</a>
-      <nav>
-        <a class="wide" href="#how">How it works</a>
-        <a class="wide" href="#privacy">Privacy</a>
-        <a href="#download">Download</a>
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img src="/icon.svg" alt="" width="34" height="34">Noxilect</a>
+      <nav class="nav" aria-label="Main">
+        <a class="nav-wide" href="#how">How it works</a>
+        <a class="nav-wide" href="#privacy">Privacy</a>
+        <a class="nav-wide" href="#questions">Questions</a>
+        <a class="nav-cta" href="#download">Download</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <div class="hero">
-      <div class="wrap">
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-head">
+        <h1 class="hero-title" id="hero-title">Your screen, as a clean PDF, with private details blacked out for good.</h1>
         <div>
-          <span class="pill">Beta for Windows</span>
-          <h1>Your screen, as a clean PDF, with private details blacked out for good.</h1>
-          <p class="lead">Press one shortcut, select part of your screen, and Noxilect reads the text, suggests what to black out and saves a tidy, searchable PDF. It all happens on your own computer.</p>
-          <div class="actions">
-            <a class="button" href="#download">Download for Windows</a>
-            <a class="button secondary" href="#how">See how it works</a>
-          </div>
-        </div>
-        <div class="snip" aria-hidden="true">
-          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-          <div class="page">
-            <div class="t h"></div>
-            <div class="t w90"></div>
-            <div class="t w75"></div>
-            <div class="redacted">REDACTED</div>
-            <div class="t w82"></div>
-            <div class="t w60"></div>
-          </div>
+          <p class="lead">Press one shortcut and drag over part of your screen. Noxilect reads the text, suggests what to black out and saves a tidy, searchable PDF. All of it happens on your own computer.</p>
+          <a class="button" href="#download">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+            Download for Windows
+          </a>
+          <p class="fine">Free beta for Windows 10 and 11.</p>
         </div>
       </div>
-    </div>
 
-    <section class="soft" id="how">
+      <div class="desk">
+        <div class="wrap">
+          <figure class="demo" role="img" aria-label="A captured support ticket. Noxilect has found an email address, a phone number, a card number and a bank account number, and blacked each one out.">
+            <div class="frame">
+              <span class="frame-edge"></span>
+              <span class="corner corner-tl"></span><span class="corner corner-tr"></span><span class="corner corner-bl"></span><span class="corner corner-br"></span>
+              <div class="ticket">
+                <div class="ticket-bar">
+                  <span><b>Support</b><span class="ticket-crumbs"> / Refunds</span> / Ticket 48213</span>
+                  <span class="ticket-state">Waiting for finance</span>
+                </div>
+                <div class="ticket-body">
+                  <p class="ticket-title">Refund for a double charge</p>
+                  <p class="ticket-meta">Opened 9 December 2026 by Daniel Brooks</p>
+                  <p>Hello, I was charged twice for my annual plan on 8 December. Please refund the second payment, or send it by bank transfer if that is faster.</p>
+                  <p>You can reach me at <span class="pii pii-email"><span class="pii-value">daniel.brooks@example.com</span><span class="pii-bar">REDACTED</span></span> or on <span class="pii pii-phone"><span class="pii-value">+44 20 7946 0958</span><span class="pii-bar">REDACTED</span></span> after 5 pm.</p>
+                  <p>Card used: <span class="pii pii-card"><span class="pii-value">4111 1111 1111 1111</span><span class="pii-bar">REDACTED</span></span></p>
+                  <p>Bank account: <span class="pii pii-iban"><span class="pii-value">GB82 WEST 1234 5698 7654 32</span><span class="pii-bar">REDACTED</span></span></p>
+                </div>
+              </div>
+            </div>
+            <div class="demo-status">
+              <span class="chips"><span class="chip chip-before">4 private details found</span><span class="chip chip-after">Redacted and locked</span></span>
+              <span>Example with made-up details</span>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how" aria-labelledby="how-title">
       <div class="wrap">
-        <h2>From screen to PDF in four steps</h2>
-        <p class="intro">No more screenshot, crop, paint over, paste into a document and export. Noxilect does the whole loop in one place.</p>
-        <div class="grid">
-          <div class="card">
-            <span class="num">1</span>
+        <div class="section-head">
+          <h2 id="how-title">From screen to PDF in four steps</h2>
+          <p>No more screenshot, crop, paint over, paste into a document and export. Noxilect does the whole loop in one place.</p>
+        </div>
+        <ol class="steps">
+          <li>
             <h3>Capture</h3>
-            <p>Press Alt+Shift+X (or your own shortcut) and drag over the part of the screen you need. Add as many captures as you like to one PDF.</p>
-          </div>
-          <div class="card">
-            <span class="num">2</span>
+            <p>Press <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd>, or your own shortcut, and drag over what you need. Add as many captures as you like to one PDF.</p>
+          </li>
+          <li>
             <h3>Black out</h3>
-            <p>Noxilect suggests email addresses, phone numbers, card numbers, IBANs and API keys, plus words you add yourself. Accept, reject or draw your own boxes.</p>
-          </div>
-          <div class="card">
-            <span class="num">3</span>
+            <p>Noxilect suggests email addresses, phone numbers, card numbers, IBANs and API keys, plus words you add yourself. Keep a suggestion, switch it off or draw your own box.</p>
+          </li>
+          <li>
             <h3>Check the text</h3>
-            <p>Text is read on your PC and laid out as headings and paragraphs you can edit. Pictures and charts stay pictures.</p>
-          </div>
-          <div class="card">
-            <span class="num">4</span>
+            <p>The text is read on your PC and laid out as headings and paragraphs you can edit. Charts and pictures stay pictures.</p>
+          </li>
+          <li>
             <h3>Save</h3>
-            <p>Get a searchable PDF on A4 or Letter pages, saved straight to your folder, without hidden metadata about you.</p>
-          </div>
+            <p>Save a searchable PDF on A4 or Letter pages, straight to your folder, without hidden details about you.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section shots" aria-labelledby="shots-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="shots-title">What it looks like</h2>
+          <p>Real screens from the Noxilect editor, with a made-up support ticket.</p>
+        </div>
+        <figure class="shot">
+          <img src="/img/suggestions.webp" width="1520" height="965" loading="lazy" decoding="async" alt="The Noxilect editor showing a support ticket. An email address, a phone number, a card number and an IBAN are outlined in different colours, with a list of suggestions on the right.">
+          <figcaption>
+            <h3>Noxilect suggests. You decide.</h3>
+            <p>Each kind of private detail gets its own colour. Switch a suggestion off, click a word to black it out, or drag to draw your own box.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot shot-flip">
+          <img src="/img/redacted.webp" width="1520" height="965" loading="lazy" decoding="async" alt="The same ticket after applying: black REDACTED boxes over the private details, and the ticket's text on the right, ready to edit.">
+          <figcaption>
+            <h3>Blacked out for good</h3>
+            <p>When you apply, the boxes are burned into the picture and the text is read again from the blacked-out version. Then check the text and save.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap privacy-grid">
+        <div class="section-head">
+          <h2 id="privacy-title">Your screen stays on your PC</h2>
+          <p>Screens are full of things that should not travel: client names, account numbers, keys. Noxilect is built so they don't.</p>
+        </div>
+        <div>
+          <dl class="promises">
+            <div class="promise">
+              <dt>Read on your computer</dt>
+              <dd>Capturing, reading the text and blacking out all run on your PC, without any cloud service. Noxilect never sends your captures, their text or your settings anywhere.</dd>
+            </div>
+            <div class="promise">
+              <dt>Gone from the PDF</dt>
+              <dd>A black box drawn over a picture can often be lifted off again. Noxilect burns the box into the pixels, and reads the PDF's text again from the blacked-out picture, so the hidden text can't give it away either.</dd>
+            </div>
+            <div class="promise">
+              <dt>Nothing kept</dt>
+              <dd>No account, no history of your captures, no clipboard copies, no tracking. The only file Noxilect writes is the PDF you save.</dd>
+            </div>
+            <div class="promise">
+              <dt>Online only for updates</dt>
+              <dd>The download checks GitHub for new versions, and you can turn that off. The Microsoft Store copy makes no connections of its own. Neither ever sends what you capture.</dd>
+            </div>
+          </dl>
+          <p class="caveat"><strong>Please check every page.</strong> Suggestions help, but they can miss things or misread text, and Noxilect only removes what is marked. Read the full <a href="/privacy/">privacy policy</a>.</p>
         </div>
       </div>
     </section>
 
-    <section id="privacy">
-      <div class="wrap">
-        <h2>Private by design</h2>
-        <p class="intro">Screens are full of things that should not travel: client names, account numbers, keys. Noxilect is built so they don't.</p>
-        <div class="grid">
-          <div class="card">
-            <h3>Stays on your PC</h3>
-            <p>Capturing, reading the text and blacking out all run on your computer. Noxilect never sends your captures, their text or your settings anywhere.</p>
-          </div>
-          <div class="card">
-            <h3>Really gone</h3>
-            <p>Blacked-out areas are burned into the picture, and the PDF's text is read again from the blacked-out version, so the hidden text can't give it away.</p>
-          </div>
-          <div class="card">
-            <h3>Nothing kept</h3>
-            <p>No account, no history of your captures, no tracking. The only file Noxilect writes is the PDF you save.</p>
-          </div>
+    <section class="section get" id="download" aria-labelledby="download-title">
+      <div class="wrap get-grid">
+        <div>
+          <h2 id="download-title">Try the beta</h2>
+          <p class="lead">Free while Noxilect is in beta. For Windows 10 and Windows 11, 64-bit. Text is read in English for now.</p>
+          <a class="button" href="https://github.com/VISHALLkandharee/noxilect-releases/releases/latest">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+            Download for Windows
+          </a>
+          <p class="fine">Coming soon to the Microsoft Store.</p>
         </div>
-        <p class="note">Suggestions help, but they can miss things. Noxilect can only remove what is marked, so please check every page before you share it. Read the full <a href="/privacy/">privacy policy</a>.</p>
+        <ol class="install">
+          <li>On the download page, pick the file ending in <strong>Setup-…exe</strong>.</li>
+          <li>The beta is not signed yet, so Windows may say "Windows protected your PC". Click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+          <li>Noxilect installs for you alone, without asking for admin rights, and keeps itself up to date.</li>
+          <li>Press <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd> to make your first capture. Questions or ideas? Write to <a href="mailto:feedback@noxilect.com">feedback@noxilect.com</a>.</li>
+        </ol>
       </div>
     </section>
 
-    <section class="soft download" id="download">
-      <div class="wrap">
-        <h2>Try the beta</h2>
-        <p class="intro">For Windows 10 and Windows 11 (64-bit). Free during the beta. English text for now.</p>
-        <div class="actions">
-          <a class="button" href="https://github.com/VISHALLkandharee/noxilect-releases/releases/latest">Download for Windows</a>
+    <section class="section" id="questions" aria-labelledby="questions-title">
+      <div class="wrap faq-grid">
+        <div class="section-head">
+          <h2 id="questions-title">Questions</h2>
+          <p>Something else? Write to <a href="mailto:feedback@noxilect.com">feedback@noxilect.com</a>.</p>
         </div>
-        <p class="small">On the download page, pick the file ending in <strong>Setup-…exe</strong>. The beta download is not signed yet, so Windows may say "Windows protected your PC": click <strong>More info</strong>, then <strong>Run anyway</strong>. Noxilect updates itself after that. Coming soon to the Microsoft Store.</p>
-        <p class="small">Feedback and questions: <a href="mailto:feedback@noxilect.com">feedback@noxilect.com</a></p>
+        <div class="faq">
+          <details>
+            <summary>Is Noxilect free?</summary>
+            <p>Yes, it is free during the beta. If we add paid features later, we will say so clearly before anything costs money.</p>
+          </details>
+          <details>
+            <summary>Does it need the internet?</summary>
+            <p>No. Capturing, reading text, blacking out and saving all work offline. The download copy checks GitHub for new versions when it can, and you can switch that off in Settings. The Microsoft Store copy is updated by the Store.</p>
+          </details>
+          <details>
+            <summary>Why does Windows warn me when I install it?</summary>
+            <p>The beta download is not yet signed with a code-signing certificate, so Windows SmartScreen does not know it yet. Click <strong>More info</strong>, then <strong>Run anyway</strong>. The Microsoft Store copy, once it is available, installs without this warning.</p>
+          </details>
+          <details>
+            <summary>Can it miss private details?</summary>
+            <p>Yes. It suggests email addresses, phone numbers, card numbers, IBANs, API keys and your own words, but it can miss things, especially when text is hard to read. You can black out anything yourself by drawing a box or clicking a word, so check every page before you share it.</p>
+          </details>
+          <details>
+            <summary>Which languages does it read?</summary>
+            <p>English for now. More languages may follow after the beta.</p>
+          </details>
+          <details>
+            <summary>Does it work on a Mac?</summary>
+            <p>Not yet. Noxilect is for Windows 10 and Windows 11 for now.</p>
+          </details>
+          <details>
+            <summary>How do I send feedback?</summary>
+            <p>Right-click the Noxilect icon in the notification area and choose <strong>Send feedback</strong>, or write to <a href="mailto:feedback@noxilect.com">feedback@noxilect.com</a>. Please don't attach anything private.</p>
+          </details>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="wrap">
-      <span>© 2026 Noxilect</span>
-      <span><a href="/privacy/">Privacy policy</a> · <a href="mailto:feedback@noxilect.com">feedback@noxilect.com</a></span>
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <span>© 2026 Vishalkumar</span>
+      <ul>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/terms/">Terms of use</a></li>
+        <li><a href="mailto:feedback@noxilect.com">feedback@noxilect.com</a></li>
+      </ul>
     </div>
   </footer>
 </body>
